@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Learner</title>
+  <meta name="description" content="A tiny spaced-repetition quiz app.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f6f3">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#14151a">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <main id="app" aria-live="polite"></main>
+  <nav id="tabbar" aria-label="Main">
+    <a href="#/today" data-tab="today"><span class="tab-icon">☀️</span><span>Today</span></a>
+    <a href="#/decks" data-tab="decks"><span class="tab-icon">🗂️</span><span>Decks</span></a>
+    <a href="#/add" data-tab="add"><span class="tab-icon">➕</span><span>Add</span></a>
+    <a href="#/stats" data-tab="stats"><span class="tab-icon">📈</span><span>Stats</span></a>
+  </nav>
+  <div id="toast" hidden></div>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
